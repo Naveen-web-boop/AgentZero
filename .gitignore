@@ -1,0 +1,5 @@
+.a0proj/
+.sfdx/
+.sf/
+.localdevserver/
+node_modules/
